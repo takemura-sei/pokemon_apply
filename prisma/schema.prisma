@@ -1,0 +1,19 @@
+generator client {
+  provider        = "prisma-client"
+  output          = "../prisma/generated/client"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Pokemon {
+  id        Int      @id
+  name      String
+  types     Json
+  imageUrl  String
+  height    Int
+  weight    Int
+  createdAt DateTime @default(now())
+}

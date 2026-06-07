@@ -18,8 +18,11 @@ logs
 .fleet
 .idea
 CLAUDE.md
+.mcp.json
 
 # Local env files
 .env
 .env.*
 !.env.example
+
+/src/generated/prisma
