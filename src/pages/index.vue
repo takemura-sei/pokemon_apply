@@ -1,5 +1,9 @@
 <script setup lang="ts">
-const { data: pokemons } = await useFetch('/api/pokemon')
+import { usePokemon } from '@/composables/usePokemon'
+
+const { data: pokemons } = usePokemon()
+console.log(pokemons.value)
+
 </script>
 
 <template>
